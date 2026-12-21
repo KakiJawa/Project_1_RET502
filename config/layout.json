@@ -1,0 +1,3477 @@
+{
+  "world": "uts_arena",
+  "spawn": [
+    10.809,
+    -10.23,
+    1.5754
+  ],
+  "finish_index": 240,
+  "waypoints": [
+    [
+      10.787,
+      -8.728
+    ],
+    [
+      10.725,
+      -7.227
+    ],
+    [
+      10.509,
+      -5.743
+    ],
+    [
+      9.924,
+      -4.362
+    ],
+    [
+      9.388,
+      -2.964
+    ],
+    [
+      9.652,
+      -1.513
+    ],
+    [
+      10.316,
+      -0.166
+    ],
+    [
+      10.867,
+      1.231
+    ],
+    [
+      11.175,
+      2.695
+    ],
+    [
+      10.939,
+      4.171
+    ],
+    [
+      10.247,
+      5.498
+    ],
+    [
+      9.207,
+      6.575
+    ],
+    [
+      7.886,
+      7.278
+    ],
+    [
+      6.422,
+      7.601
+    ],
+    [
+      4.923,
+      7.687
+    ],
+    [
+      3.421,
+      7.677
+    ],
+    [
+      1.919,
+      7.685
+    ],
+    [
+      0.417,
+      7.732
+    ],
+    [
+      -1.085,
+      7.761
+    ],
+    [
+      -2.586,
+      7.703
+    ],
+    [
+      -4.073,
+      7.496
+    ],
+    [
+      -5.521,
+      7.102
+    ],
+    [
+      -6.9,
+      6.509
+    ],
+    [
+      -8.157,
+      5.69
+    ],
+    [
+      -9.142,
+      4.566
+    ],
+    [
+      -9.796,
+      3.215
+    ],
+    [
+      -10.463,
+      1.869
+    ],
+    [
+      -11.126,
+      0.522
+    ],
+    [
+      -11.56,
+      -0.913
+    ],
+    [
+      -11.659,
+      -2.409
+    ],
+    [
+      -11.478,
+      -3.899
+    ],
+    [
+      -11.193,
+      -5.374
+    ],
+    [
+      -11.108,
+      -6.871
+    ],
+    [
+      -11.097,
+      -8.372
+    ],
+    [
+      -10.58,
+      -9.765
+    ],
+    [
+      -9.407,
+      -10.661
+    ],
+    [
+      -7.924,
+      -10.866
+    ],
+    [
+      -6.425,
+      -10.945
+    ],
+    [
+      -4.942,
+      -11.18
+    ],
+    [
+      -3.483,
+      -11.54
+    ],
+    [
+      -2.044,
+      -11.97
+    ],
+    [
+      -0.609,
+      -12.416
+    ],
+    [
+      0.837,
+      -12.821
+    ],
+    [
+      2.303,
+      -13.148
+    ],
+    [
+      3.787,
+      -13.382
+    ],
+    [
+      5.283,
+      -13.511
+    ],
+    [
+      6.785,
+      -13.525
+    ],
+    [
+      8.28,
+      -13.392
+    ]
+  ],
+  "inspections": [
+    {
+      "color": "biru",
+      "center": [
+        -9.424,
+        -8.742
+      ],
+      "size": [
+        1.4,
+        0.75
+      ],
+      "view_idx": 164,
+      "view_xy": [
+        -11.102,
+        -6.571
+      ],
+      "look_yaw": -0.913,
+      "face_dist": 1.6,
+      "sweep_clear": 1.16,
+      "name": "Kotak 1 (biru)"
+    },
+    {
+      "color": "hijau",
+      "center": [
+        -6.634,
+        -11.78
+      ],
+      "size": [
+        1.1,
+        0.55
+      ],
+      "view_idx": 182,
+      "view_xy": [
+        -8.823,
+        -10.797
+      ],
+      "look_yaw": -0.4221,
+      "face_dist": 1.36,
+      "sweep_clear": 0.91,
+      "name": "Kotak 2 (hijau)"
+    },
+    {
+      "color": "biru",
+      "center": [
+        10.54,
+        -12.524
+      ],
+      "size": [
+        1.6,
+        2.2
+      ],
+      "view_idx": 237,
+      "view_xy": [
+        7.386,
+        -13.496
+      ],
+      "look_yaw": 0.299,
+      "face_dist": 1.79,
+      "sweep_clear": 1.35,
+      "name": "Kotak 3 (biru)"
+    }
+  ],
+  "prims": [
+    {
+      "kind": "box",
+      "x": 0.0,
+      "y": 0.0,
+      "z": -0.03,
+      "yaw": 0.0,
+      "size": [
+        30.0,
+        30.0,
+        0.06
+      ],
+      "color": "floor",
+      "collision": true
+    },
+    {
+      "kind": "box",
+      "x": 0.0,
+      "y": 14.8,
+      "z": 0.6,
+      "yaw": 0.0,
+      "size": [
+        30.0,
+        0.4,
+        1.2
+      ],
+      "color": "stone",
+      "collision": true
+    },
+    {
+      "kind": "box",
+      "x": 0.0,
+      "y": -14.8,
+      "z": 0.6,
+      "yaw": 0.0,
+      "size": [
+        30.0,
+        0.4,
+        1.2
+      ],
+      "color": "stone",
+      "collision": true
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": 0.0,
+      "z": 0.6,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        29.2,
+        1.2
+      ],
+      "color": "stone",
+      "collision": true
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": 0.0,
+      "z": 0.6,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        29.2,
+        1.2
+      ],
+      "color": "stone",
+      "collision": true
+    },
+    {
+      "kind": "box",
+      "x": -11.7,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -11.7,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": -11.7,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": -11.7,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -9.9,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -9.9,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": -9.9,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": -9.9,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -8.1,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -8.1,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": -8.1,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": -8.1,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -6.3,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -6.3,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": -6.3,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": -6.3,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -4.5,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -4.5,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": -4.5,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": -4.5,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -2.7,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -2.7,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": -2.7,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": -2.7,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -0.9,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -0.9,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": -0.9,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": -0.9,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 0.9,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 0.9,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": 0.9,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": 0.9,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 2.7,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 2.7,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": 2.7,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": 2.7,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 4.5,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 4.5,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": 4.5,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": 4.5,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 6.3,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 6.3,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": 6.3,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": 6.3,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 8.1,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 8.1,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": 8.1,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": 8.1,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 9.9,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 9.9,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": 9.9,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": 9.9,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 11.7,
+      "y": 14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 11.7,
+      "y": -14.8,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.9,
+        0.4,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.8,
+      "y": 11.7,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.8,
+      "y": 11.7,
+      "z": 1.425,
+      "yaw": 0.0,
+      "size": [
+        0.4,
+        0.9,
+        0.45
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "cylinder",
+      "x": 13.8,
+      "y": 13.8,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        1.4,
+        0.5
+      ],
+      "color": "stone_dark",
+      "collision": true
+    },
+    {
+      "kind": "cylinder",
+      "x": 13.8,
+      "y": 13.8,
+      "z": 2.75,
+      "yaw": 0.0,
+      "size": [
+        1.2,
+        4.5
+      ],
+      "color": "stone",
+      "collision": true
+    },
+    {
+      "kind": "cylinder",
+      "x": 13.8,
+      "y": 13.8,
+      "z": 5.175,
+      "yaw": 0.0,
+      "size": [
+        1.45,
+        0.35
+      ],
+      "color": "stone_dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 15.08,
+      "y": 13.8,
+      "z": 5.625,
+      "yaw": 0.0,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.705,
+      "y": 14.705,
+      "z": 5.625,
+      "yaw": 0.7854,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 13.8,
+      "y": 15.08,
+      "z": 5.625,
+      "yaw": 1.5708,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.895,
+      "y": 14.705,
+      "z": 5.625,
+      "yaw": 2.3562,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.52,
+      "y": 13.8,
+      "z": 5.625,
+      "yaw": 3.1416,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.895,
+      "y": 12.895,
+      "z": 5.625,
+      "yaw": 3.927,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 13.8,
+      "y": 12.52,
+      "z": 5.625,
+      "yaw": 4.7124,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.705,
+      "y": 12.895,
+      "z": 5.625,
+      "yaw": 5.4978,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "cone",
+      "x": 13.8,
+      "y": 13.8,
+      "z": 6.35,
+      "yaw": 0.0,
+      "size": [
+        1.0,
+        2.0
+      ],
+      "color": "roof",
+      "collision": false
+    },
+    {
+      "kind": "cylinder",
+      "x": 13.8,
+      "y": 13.8,
+      "z": 8.0,
+      "yaw": 0.0,
+      "size": [
+        0.03,
+        1.6
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.08,
+      "y": 13.8,
+      "z": 8.5,
+      "yaw": 0.0,
+      "size": [
+        0.5,
+        0.02,
+        0.3
+      ],
+      "color": "red",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.951,
+      "y": 12.951,
+      "z": 1.05,
+      "yaw": -2.3562,
+      "size": [
+        0.12,
+        0.6,
+        1.1
+      ],
+      "color": "wood",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.951,
+      "y": 12.951,
+      "z": 3.6,
+      "yaw": -2.3562,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.633,
+      "y": 13.52,
+      "z": 3.6,
+      "yaw": -2.9062,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 13.52,
+      "y": 12.633,
+      "z": 3.6,
+      "yaw": -1.8062,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "cylinder",
+      "x": -13.8,
+      "y": 13.8,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        1.4,
+        0.5
+      ],
+      "color": "stone_dark",
+      "collision": true
+    },
+    {
+      "kind": "cylinder",
+      "x": -13.8,
+      "y": 13.8,
+      "z": 2.75,
+      "yaw": 0.0,
+      "size": [
+        1.2,
+        4.5
+      ],
+      "color": "stone",
+      "collision": true
+    },
+    {
+      "kind": "cylinder",
+      "x": -13.8,
+      "y": 13.8,
+      "z": 5.175,
+      "yaw": 0.0,
+      "size": [
+        1.45,
+        0.35
+      ],
+      "color": "stone_dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.52,
+      "y": 13.8,
+      "z": 5.625,
+      "yaw": 0.0,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.895,
+      "y": 14.705,
+      "z": 5.625,
+      "yaw": 0.7854,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -13.8,
+      "y": 15.08,
+      "z": 5.625,
+      "yaw": 1.5708,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.705,
+      "y": 14.705,
+      "z": 5.625,
+      "yaw": 2.3562,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -15.08,
+      "y": 13.8,
+      "z": 5.625,
+      "yaw": 3.1416,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.705,
+      "y": 12.895,
+      "z": 5.625,
+      "yaw": 3.927,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -13.8,
+      "y": 12.52,
+      "z": 5.625,
+      "yaw": 4.7124,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.895,
+      "y": 12.895,
+      "z": 5.625,
+      "yaw": 5.4978,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "cone",
+      "x": -13.8,
+      "y": 13.8,
+      "z": 6.35,
+      "yaw": 0.0,
+      "size": [
+        1.0,
+        2.0
+      ],
+      "color": "roof",
+      "collision": false
+    },
+    {
+      "kind": "cylinder",
+      "x": -13.8,
+      "y": 13.8,
+      "z": 8.0,
+      "yaw": 0.0,
+      "size": [
+        0.03,
+        1.6
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -13.52,
+      "y": 13.8,
+      "z": 8.5,
+      "yaw": 0.0,
+      "size": [
+        0.5,
+        0.02,
+        0.3
+      ],
+      "color": "blue",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.951,
+      "y": 12.951,
+      "z": 1.05,
+      "yaw": -0.7854,
+      "size": [
+        0.12,
+        0.6,
+        1.1
+      ],
+      "color": "wood",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.951,
+      "y": 12.951,
+      "z": 3.6,
+      "yaw": -0.7854,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -13.52,
+      "y": 12.633,
+      "z": 3.6,
+      "yaw": -1.3354,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.633,
+      "y": 13.52,
+      "z": 3.6,
+      "yaw": -0.2354,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "cylinder",
+      "x": -13.8,
+      "y": -13.8,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        1.4,
+        0.5
+      ],
+      "color": "stone_dark",
+      "collision": true
+    },
+    {
+      "kind": "cylinder",
+      "x": -13.8,
+      "y": -13.8,
+      "z": 2.75,
+      "yaw": 0.0,
+      "size": [
+        1.2,
+        4.5
+      ],
+      "color": "stone",
+      "collision": true
+    },
+    {
+      "kind": "cylinder",
+      "x": -13.8,
+      "y": -13.8,
+      "z": 5.175,
+      "yaw": 0.0,
+      "size": [
+        1.45,
+        0.35
+      ],
+      "color": "stone_dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.52,
+      "y": -13.8,
+      "z": 5.625,
+      "yaw": 0.0,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.895,
+      "y": -12.895,
+      "z": 5.625,
+      "yaw": 0.7854,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -13.8,
+      "y": -12.52,
+      "z": 5.625,
+      "yaw": 1.5708,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.705,
+      "y": -12.895,
+      "z": 5.625,
+      "yaw": 2.3562,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -15.08,
+      "y": -13.8,
+      "z": 5.625,
+      "yaw": 3.1416,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -14.705,
+      "y": -14.705,
+      "z": 5.625,
+      "yaw": 3.927,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -13.8,
+      "y": -15.08,
+      "z": 5.625,
+      "yaw": 4.7124,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.895,
+      "y": -14.705,
+      "z": 5.625,
+      "yaw": 5.4978,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "cone",
+      "x": -13.8,
+      "y": -13.8,
+      "z": 6.35,
+      "yaw": 0.0,
+      "size": [
+        1.0,
+        2.0
+      ],
+      "color": "roof",
+      "collision": false
+    },
+    {
+      "kind": "cylinder",
+      "x": -13.8,
+      "y": -13.8,
+      "z": 8.0,
+      "yaw": 0.0,
+      "size": [
+        0.03,
+        1.6
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -13.52,
+      "y": -13.8,
+      "z": 8.5,
+      "yaw": 0.0,
+      "size": [
+        0.5,
+        0.02,
+        0.3
+      ],
+      "color": "green",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.951,
+      "y": -12.951,
+      "z": 1.05,
+      "yaw": 0.7854,
+      "size": [
+        0.12,
+        0.6,
+        1.1
+      ],
+      "color": "wood",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.951,
+      "y": -12.951,
+      "z": 3.6,
+      "yaw": 0.7854,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -12.633,
+      "y": -13.52,
+      "z": 3.6,
+      "yaw": 0.2354,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": -13.52,
+      "y": -12.633,
+      "z": 3.6,
+      "yaw": 1.3354,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "cylinder",
+      "x": 13.8,
+      "y": -13.8,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        1.4,
+        0.5
+      ],
+      "color": "stone_dark",
+      "collision": true
+    },
+    {
+      "kind": "cylinder",
+      "x": 13.8,
+      "y": -13.8,
+      "z": 2.75,
+      "yaw": 0.0,
+      "size": [
+        1.2,
+        4.5
+      ],
+      "color": "stone",
+      "collision": true
+    },
+    {
+      "kind": "cylinder",
+      "x": 13.8,
+      "y": -13.8,
+      "z": 5.175,
+      "yaw": 0.0,
+      "size": [
+        1.45,
+        0.35
+      ],
+      "color": "stone_dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 15.08,
+      "y": -13.8,
+      "z": 5.625,
+      "yaw": 0.0,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.705,
+      "y": -12.895,
+      "z": 5.625,
+      "yaw": 0.7854,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 13.8,
+      "y": -12.52,
+      "z": 5.625,
+      "yaw": 1.5708,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.895,
+      "y": -12.895,
+      "z": 5.625,
+      "yaw": 2.3562,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.52,
+      "y": -13.8,
+      "z": 5.625,
+      "yaw": 3.1416,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.895,
+      "y": -14.705,
+      "z": 5.625,
+      "yaw": 3.927,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 13.8,
+      "y": -15.08,
+      "z": 5.625,
+      "yaw": 4.7124,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.705,
+      "y": -14.705,
+      "z": 5.625,
+      "yaw": 5.4978,
+      "size": [
+        0.5,
+        0.55,
+        0.55
+      ],
+      "color": "stone",
+      "collision": false
+    },
+    {
+      "kind": "cone",
+      "x": 13.8,
+      "y": -13.8,
+      "z": 6.35,
+      "yaw": 0.0,
+      "size": [
+        1.0,
+        2.0
+      ],
+      "color": "roof",
+      "collision": false
+    },
+    {
+      "kind": "cylinder",
+      "x": 13.8,
+      "y": -13.8,
+      "z": 8.0,
+      "yaw": 0.0,
+      "size": [
+        0.03,
+        1.6
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 14.08,
+      "y": -13.8,
+      "z": 8.5,
+      "yaw": 0.0,
+      "size": [
+        0.5,
+        0.02,
+        0.3
+      ],
+      "color": "gold",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.951,
+      "y": -12.951,
+      "z": 1.05,
+      "yaw": 2.3562,
+      "size": [
+        0.12,
+        0.6,
+        1.1
+      ],
+      "color": "wood",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.951,
+      "y": -12.951,
+      "z": 3.6,
+      "yaw": 2.3562,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 13.52,
+      "y": -12.633,
+      "z": 3.6,
+      "yaw": 1.8062,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 12.633,
+      "y": -13.52,
+      "z": 3.6,
+      "yaw": 2.9062,
+      "size": [
+        0.1,
+        0.16,
+        0.8
+      ],
+      "color": "dark",
+      "collision": false
+    },
+    {
+      "kind": "sphere",
+      "x": -2.046,
+      "y": 8.688,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": -2.046,
+      "y": 6.688,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": -0.248,
+      "y": 8.688,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": -0.248,
+      "y": 6.688,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 1.55,
+      "y": 8.688,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 1.55,
+      "y": 6.688,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 3.348,
+      "y": 8.688,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 3.348,
+      "y": 6.688,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 9.486,
+      "y": -5.394,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 11.284,
+      "y": -5.456,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 8.494,
+      "y": -2.17,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 10.23,
+      "y": -2.294,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 9.734,
+      "y": 0.806,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 11.47,
+      "y": 0.434,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": -10.85,
+      "y": 3.1,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": -9.052,
+      "y": 2.79,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": -12.276,
+      "y": -0.248,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": -10.54,
+      "y": -0.248,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": -12.462,
+      "y": -3.348,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": -10.726,
+      "y": -3.1,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        0.25
+      ],
+      "color": "red",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 9.796,
+      "y": -11.966,
+      "z": 0.18,
+      "yaw": 0.0,
+      "size": [
+        0.18
+      ],
+      "color": "blue",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 9.796,
+      "y": -12.71,
+      "z": 0.18,
+      "yaw": 0.0,
+      "size": [
+        0.18
+      ],
+      "color": "blue",
+      "collision": true
+    },
+    {
+      "kind": "sphere",
+      "x": 9.796,
+      "y": -13.454,
+      "z": 0.18,
+      "yaw": 0.0,
+      "size": [
+        0.18
+      ],
+      "color": "blue",
+      "collision": true
+    },
+    {
+      "kind": "box",
+      "x": -9.424,
+      "y": -8.742,
+      "z": 0.3,
+      "yaw": 0.0,
+      "size": [
+        1.4,
+        0.75,
+        0.6
+      ],
+      "color": "blue",
+      "collision": true
+    },
+    {
+      "kind": "box",
+      "x": -6.634,
+      "y": -11.78,
+      "z": 0.25,
+      "yaw": 0.0,
+      "size": [
+        1.1,
+        0.55,
+        0.5
+      ],
+      "color": "green",
+      "collision": true
+    },
+    {
+      "kind": "box",
+      "x": 10.54,
+      "y": -12.524,
+      "z": 0.5,
+      "yaw": 0.0,
+      "size": [
+        1.6,
+        2.2,
+        1.0
+      ],
+      "color": "blue",
+      "collision": true
+    },
+    {
+      "kind": "box",
+      "x": 10.809,
+      "y": -10.23,
+      "z": 0.013,
+      "yaw": 1.5754,
+      "size": [
+        0.25,
+        1.0,
+        0.003
+      ],
+      "color": "gold",
+      "collision": false
+    },
+    {
+      "kind": "box",
+      "x": 8.28,
+      "y": -13.392,
+      "z": 0.013,
+      "yaw": 0.2096,
+      "size": [
+        0.25,
+        1.0,
+        0.003
+      ],
+      "color": "white",
+      "collision": false
+    }
+  ],
+  "track": [
+    [
+      10.809,
+      -10.23
+    ],
+    [
+      10.808,
+      -9.929
+    ],
+    [
+      10.805,
+      -9.629
+    ],
+    [
+      10.801,
+      -9.328
+    ],
+    [
+      10.795,
+      -9.028
+    ],
+    [
+      10.787,
+      -8.728
+    ],
+    [
+      10.778,
+      -8.427
+    ],
+    [
+      10.768,
+      -8.127
+    ],
+    [
+      10.755,
+      -7.827
+    ],
+    [
+      10.741,
+      -7.527
+    ],
+    [
+      10.725,
+      -7.227
+    ],
+    [
+      10.704,
+      -6.927
+    ],
+    [
+      10.675,
+      -6.628
+    ],
+    [
+      10.635,
+      -6.33
+    ],
+    [
+      10.58,
+      -6.035
+    ],
+    [
+      10.509,
+      -5.743
+    ],
+    [
+      10.419,
+      -5.456
+    ],
+    [
+      10.31,
+      -5.176
+    ],
+    [
+      10.188,
+      -4.902
+    ],
+    [
+      10.057,
+      -4.631
+    ],
+    [
+      9.924,
+      -4.362
+    ],
+    [
+      9.792,
+      -4.092
+    ],
+    [
+      9.666,
+      -3.819
+    ],
+    [
+      9.552,
+      -3.541
+    ],
+    [
+      9.457,
+      -3.256
+    ],
+    [
+      9.388,
+      -2.964
+    ],
+    [
+      9.356,
+      -2.665
+    ],
+    [
+      9.37,
+      -2.366
+    ],
+    [
+      9.432,
+      -2.072
+    ],
+    [
+      9.531,
+      -1.788
+    ],
+    [
+      9.652,
+      -1.513
+    ],
+    [
+      9.786,
+      -1.245
+    ],
+    [
+      9.926,
+      -0.978
+    ],
+    [
+      10.063,
+      -0.711
+    ],
+    [
+      10.193,
+      -0.44
+    ],
+    [
+      10.316,
+      -0.166
+    ],
+    [
+      10.433,
+      0.111
+    ],
+    [
+      10.546,
+      0.389
+    ],
+    [
+      10.656,
+      0.668
+    ],
+    [
+      10.764,
+      0.949
+    ],
+    [
+      10.867,
+      1.231
+    ],
+    [
+      10.961,
+      1.517
+    ],
+    [
+      11.042,
+      1.806
+    ],
+    [
+      11.108,
+      2.099
+    ],
+    [
+      11.154,
+      2.396
+    ],
+    [
+      11.175,
+      2.695
+    ],
+    [
+      11.172,
+      2.996
+    ],
+    [
+      11.146,
+      3.295
+    ],
+    [
+      11.097,
+      3.591
+    ],
+    [
+      11.028,
+      3.884
+    ],
+    [
+      10.939,
+      4.171
+    ],
+    [
+      10.833,
+      4.452
+    ],
+    [
+      10.709,
+      4.726
+    ],
+    [
+      10.57,
+      4.992
+    ],
+    [
+      10.415,
+      5.249
+    ],
+    [
+      10.247,
+      5.498
+    ],
+    [
+      10.064,
+      5.737
+    ],
+    [
+      9.869,
+      5.965
+    ],
+    [
+      9.66,
+      6.181
+    ],
+    [
+      9.44,
+      6.385
+    ],
+    [
+      9.207,
+      6.575
+    ],
+    [
+      8.962,
+      6.749
+    ],
+    [
+      8.707,
+      6.907
+    ],
+    [
+      8.441,
+      7.047
+    ],
+    [
+      8.167,
+      7.171
+    ],
+    [
+      7.886,
+      7.278
+    ],
+    [
+      7.6,
+      7.369
+    ],
+    [
+      7.31,
+      7.445
+    ],
+    [
+      7.016,
+      7.509
+    ],
+    [
+      6.72,
+      7.56
+    ],
+    [
+      6.422,
+      7.601
+    ],
+    [
+      6.123,
+      7.632
+    ],
+    [
+      5.824,
+      7.655
+    ],
+    [
+      5.524,
+      7.672
+    ],
+    [
+      5.224,
+      7.682
+    ],
+    [
+      4.923,
+      7.687
+    ],
+    [
+      4.623,
+      7.689
+    ],
+    [
+      4.322,
+      7.688
+    ],
+    [
+      4.022,
+      7.685
+    ],
+    [
+      3.721,
+      7.681
+    ],
+    [
+      3.421,
+      7.677
+    ],
+    [
+      3.12,
+      7.674
+    ],
+    [
+      2.82,
+      7.673
+    ],
+    [
+      2.519,
+      7.675
+    ],
+    [
+      2.219,
+      7.679
+    ],
+    [
+      1.919,
+      7.685
+    ],
+    [
+      1.618,
+      7.693
+    ],
+    [
+      1.318,
+      7.702
+    ],
+    [
+      1.018,
+      7.712
+    ],
+    [
+      0.717,
+      7.722
+    ],
+    [
+      0.417,
+      7.732
+    ],
+    [
+      0.117,
+      7.741
+    ],
+    [
+      -0.184,
+      7.749
+    ],
+    [
+      -0.484,
+      7.756
+    ],
+    [
+      -0.784,
+      7.76
+    ],
+    [
+      -1.085,
+      7.761
+    ],
+    [
+      -1.385,
+      7.758
+    ],
+    [
+      -1.686,
+      7.752
+    ],
+    [
+      -1.986,
+      7.741
+    ],
+    [
+      -2.286,
+      7.725
+    ],
+    [
+      -2.586,
+      7.703
+    ],
+    [
+      -2.885,
+      7.676
+    ],
+    [
+      -3.183,
+      7.642
+    ],
+    [
+      -3.481,
+      7.601
+    ],
+    [
+      -3.778,
+      7.552
+    ],
+    [
+      -4.073,
+      7.496
+    ],
+    [
+      -4.367,
+      7.433
+    ],
+    [
+      -4.658,
+      7.362
+    ],
+    [
+      -4.948,
+      7.283
+    ],
+    [
+      -5.236,
+      7.197
+    ],
+    [
+      -5.521,
+      7.102
+    ],
+    [
+      -5.804,
+      7.0
+    ],
+    [
+      -6.083,
+      6.889
+    ],
+    [
+      -6.359,
+      6.771
+    ],
+    [
+      -6.632,
+      6.644
+    ],
+    [
+      -6.9,
+      6.509
+    ],
+    [
+      -7.164,
+      6.366
+    ],
+    [
+      -7.423,
+      6.213
+    ],
+    [
+      -7.675,
+      6.05
+    ],
+    [
+      -7.92,
+      5.876
+    ],
+    [
+      -8.157,
+      5.69
+    ],
+    [
+      -8.382,
+      5.492
+    ],
+    [
+      -8.596,
+      5.281
+    ],
+    [
+      -8.795,
+      5.056
+    ],
+    [
+      -8.978,
+      4.818
+    ],
+    [
+      -9.142,
+      4.566
+    ],
+    [
+      -9.29,
+      4.305
+    ],
+    [
+      -9.426,
+      4.037
+    ],
+    [
+      -9.553,
+      3.764
+    ],
+    [
+      -9.675,
+      3.49
+    ],
+    [
+      -9.796,
+      3.215
+    ],
+    [
+      -9.92,
+      2.941
+    ],
+    [
+      -10.05,
+      2.67
+    ],
+    [
+      -10.184,
+      2.402
+    ],
+    [
+      -10.323,
+      2.135
+    ],
+    [
+      -10.463,
+      1.869
+    ],
+    [
+      -10.602,
+      1.603
+    ],
+    [
+      -10.74,
+      1.336
+    ],
+    [
+      -10.875,
+      1.068
+    ],
+    [
+      -11.004,
+      0.796
+    ],
+    [
+      -11.126,
+      0.522
+    ],
+    [
+      -11.239,
+      0.243
+    ],
+    [
+      -11.34,
+      -0.04
+    ],
+    [
+      -11.428,
+      -0.327
+    ],
+    [
+      -11.501,
+      -0.618
+    ],
+    [
+      -11.56,
+      -0.913
+    ],
+    [
+      -11.605,
+      -1.21
+    ],
+    [
+      -11.637,
+      -1.509
+    ],
+    [
+      -11.656,
+      -1.809
+    ],
+    [
+      -11.663,
+      -2.109
+    ],
+    [
+      -11.659,
+      -2.409
+    ],
+    [
+      -11.643,
+      -2.709
+    ],
+    [
+      -11.616,
+      -3.009
+    ],
+    [
+      -11.579,
+      -3.307
+    ],
+    [
+      -11.532,
+      -3.604
+    ],
+    [
+      -11.478,
+      -3.899
+    ],
+    [
+      -11.42,
+      -4.194
+    ],
+    [
+      -11.359,
+      -4.488
+    ],
+    [
+      -11.3,
+      -4.783
+    ],
+    [
+      -11.243,
+      -5.078
+    ],
+    [
+      -11.193,
+      -5.374
+    ],
+    [
+      -11.151,
+      -5.672
+    ],
+    [
+      -11.121,
+      -5.97
+    ],
+    [
+      -11.104,
+      -6.27
+    ],
+    [
+      -11.102,
+      -6.571
+    ],
+    [
+      -11.108,
+      -6.871
+    ],
+    [
+      -11.118,
+      -7.172
+    ],
+    [
+      -11.127,
+      -7.472
+    ],
+    [
+      -11.131,
+      -7.772
+    ],
+    [
+      -11.122,
+      -8.073
+    ],
+    [
+      -11.097,
+      -8.372
+    ],
+    [
+      -11.05,
+      -8.669
+    ],
+    [
+      -10.976,
+      -8.96
+    ],
+    [
+      -10.872,
+      -9.241
+    ],
+    [
+      -10.739,
+      -9.511
+    ],
+    [
+      -10.58,
+      -9.765
+    ],
+    [
+      -10.394,
+      -10.001
+    ],
+    [
+      -10.183,
+      -10.215
+    ],
+    [
+      -9.946,
+      -10.399
+    ],
+    [
+      -9.685,
+      -10.548
+    ],
+    [
+      -9.407,
+      -10.661
+    ],
+    [
+      -9.118,
+      -10.742
+    ],
+    [
+      -8.823,
+      -10.797
+    ],
+    [
+      -8.524,
+      -10.832
+    ],
+    [
+      -8.225,
+      -10.853
+    ],
+    [
+      -7.924,
+      -10.866
+    ],
+    [
+      -7.624,
+      -10.874
+    ],
+    [
+      -7.324,
+      -10.883
+    ],
+    [
+      -7.024,
+      -10.896
+    ],
+    [
+      -6.724,
+      -10.917
+    ],
+    [
+      -6.425,
+      -10.945
+    ],
+    [
+      -6.126,
+      -10.98
+    ],
+    [
+      -5.829,
+      -11.021
+    ],
+    [
+      -5.532,
+      -11.068
+    ],
+    [
+      -5.236,
+      -11.122
+    ],
+    [
+      -4.942,
+      -11.18
+    ],
+    [
+      -4.648,
+      -11.244
+    ],
+    [
+      -4.355,
+      -11.312
+    ],
+    [
+      -4.064,
+      -11.384
+    ],
+    [
+      -3.773,
+      -11.46
+    ],
+    [
+      -3.483,
+      -11.54
+    ],
+    [
+      -3.194,
+      -11.622
+    ],
+    [
+      -2.906,
+      -11.706
+    ],
+    [
+      -2.618,
+      -11.793
+    ],
+    [
+      -2.331,
+      -11.881
+    ],
+    [
+      -2.044,
+      -11.97
+    ],
+    [
+      -1.757,
+      -12.06
+    ],
+    [
+      -1.47,
+      -12.149
+    ],
+    [
+      -1.184,
+      -12.239
+    ],
+    [
+      -0.897,
+      -12.328
+    ],
+    [
+      -0.609,
+      -12.416
+    ],
+    [
+      -0.321,
+      -12.502
+    ],
+    [
+      -0.033,
+      -12.586
+    ],
+    [
+      0.256,
+      -12.667
+    ],
+    [
+      0.546,
+      -12.746
+    ],
+    [
+      0.837,
+      -12.821
+    ],
+    [
+      1.129,
+      -12.894
+    ],
+    [
+      1.421,
+      -12.963
+    ],
+    [
+      1.715,
+      -13.028
+    ],
+    [
+      2.009,
+      -13.09
+    ],
+    [
+      2.303,
+      -13.148
+    ],
+    [
+      2.599,
+      -13.203
+    ],
+    [
+      2.895,
+      -13.254
+    ],
+    [
+      3.192,
+      -13.301
+    ],
+    [
+      3.489,
+      -13.344
+    ],
+    [
+      3.787,
+      -13.382
+    ],
+    [
+      4.085,
+      -13.417
+    ],
+    [
+      4.384,
+      -13.447
+    ],
+    [
+      4.684,
+      -13.473
+    ],
+    [
+      4.983,
+      -13.494
+    ],
+    [
+      5.283,
+      -13.511
+    ],
+    [
+      5.584,
+      -13.523
+    ],
+    [
+      5.884,
+      -13.531
+    ],
+    [
+      6.184,
+      -13.534
+    ],
+    [
+      6.485,
+      -13.532
+    ],
+    [
+      6.785,
+      -13.525
+    ],
+    [
+      7.086,
+      -13.513
+    ],
+    [
+      7.386,
+      -13.496
+    ],
+    [
+      7.685,
+      -13.473
+    ],
+    [
+      7.984,
+      -13.439
+    ],
+    [
+      8.28,
+      -13.392
+    ],
+    [
+      8.574,
+      -13.33
+    ],
+    [
+      8.863,
+      -13.248
+    ],
+    [
+      9.145,
+      -13.143
+    ],
+    [
+      9.416,
+      -13.013
+    ],
+    [
+      9.671,
+      -12.855
+    ],
+    [
+      9.908,
+      -12.671
+    ],
+    [
+      10.123,
+      -12.461
+    ],
+    [
+      10.314,
+      -12.229
+    ],
+    [
+      10.477,
+      -11.977
+    ],
+    [
+      10.61,
+      -11.708
+    ],
+    [
+      10.706,
+      -11.424
+    ],
+    [
+      10.766,
+      -11.129
+    ],
+    [
+      10.796,
+      -10.83
+    ],
+    [
+      10.808,
+      -10.53
+    ]
+  ]
+}

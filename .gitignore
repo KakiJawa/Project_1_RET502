@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# OS / editor temporary files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Local simulation screenshots/outputs
+uts_photos/
